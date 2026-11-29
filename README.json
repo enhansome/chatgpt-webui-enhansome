@@ -20,7 +20,7 @@
                 "open_issues": 37,
                 "owner": "JunChenMoCode",
                 "repo": "ChatGPT_JCM",
-                "stars": 2909,
+                "stars": 2908,
                 "topics": []
               },
               "title": "ChatGPT_JCM",
@@ -48,7 +48,7 @@
                 "open_issues": 1,
                 "owner": "Chanzhaoyu",
                 "repo": "chatgpt-web",
-                "stars": 31298,
+                "stars": 31295,
                 "topics": []
               },
               "title": "ChatGPT Web",
@@ -79,7 +79,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-20T10:19:31Z",
-                "open_issues": 875,
+                "open_issues": 877,
                 "owner": "ChatGPTNextWeb",
                 "repo": "NextChat",
                 "stars": 88984,
@@ -129,7 +129,7 @@
                 "open_issues": 49,
                 "owner": "anse-app",
                 "repo": "chatgpt-demo",
-                "stars": 7904,
+                "stars": 7903,
                 "topics": [
                   "astro",
                   "chatgpt",
@@ -159,7 +159,7 @@
                 "open_issues": 40,
                 "owner": "ourongxing",
                 "repo": "chatgpt-vercel",
-                "stars": 3203,
+                "stars": 3202,
                 "topics": [
                   "chatgpt",
                   "edge-function",
@@ -410,11 +410,11 @@
             "id": 196701619,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:48:28Z",
-            "open_issues": 1477,
+            "last_commit": "2026-11-28T16:11:42Z",
+            "open_issues": 1476,
             "owner": "tauri-apps",
             "repo": "tauri",
-            "stars": 113211,
+            "stars": 113244,
             "topics": [
               "app-framework",
               "cross-platform",
@@ -449,11 +449,11 @@
                 "id": 522158088,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:25:54Z",
-                "open_issues": 62,
+                "last_commit": "2026-11-29T09:41:50Z",
+                "open_issues": 48,
                 "owner": "zhayujie",
                 "repo": "CowAgent",
-                "stars": 48117,
+                "stars": 48128,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -555,11 +555,11 @@
             "id": 574523116,
             "language": "MDX",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T06:59:45Z",
-            "open_issues": 100,
+            "last_commit": "2026-11-29T03:12:54Z",
+            "open_issues": 103,
             "owner": "f",
             "repo": "prompts.chat",
-            "stars": 178742,
+            "stars": 178827,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -641,7 +641,7 @@
                 "open_issues": 16,
                 "owner": "chathub-dev",
                 "repo": "chathub",
-                "stars": 10667,
+                "stars": 10664,
                 "topics": [
                   "all-in-one",
                   "browser-extension",
@@ -681,7 +681,7 @@
                 "open_issues": 1043,
                 "owner": "songquanpeng",
                 "repo": "one-api",
-                "stars": 37487,
+                "stars": 37486,
                 "topics": [
                   "api",
                   "api-gateway",
@@ -709,7 +709,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:49:08.470Z",
+    "last_updated": "2026-11-29T09:52:49.495Z",
     "original_repository_info": {
       "archived": false,
       "description": "chatgpt 全栈解决方案, chat gpt webui , chatgpt full stack solution, chatgpt about, chatgpt deploy,gpt-4,gpt-3.5",
